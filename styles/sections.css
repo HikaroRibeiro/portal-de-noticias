@@ -9,9 +9,10 @@
         Para adicionar um fundo com um degradê.
     */
     .card{
-        position: relative;
-        overflow: hidden;
         border-radius: 4px;
+        overflow: hidden;
+        position: relative;
+        
         &::before{
             content: "";
             position: absolute;
@@ -28,6 +29,12 @@
             bottom: 0;
 
             padding: 24px;
+            /*
+                Tem uma classe com "text-lg", se positivo padding de 12 px
+            */
+            &:has(.text-lg){
+                padding: 12px;
+            }
 
             h2{
                 margin-top: 8px;
